@@ -1,1 +1,1 @@
-The sandbox should be isolated separately. So we need to add the separate isolate to fibjs.
+The sandbox should be isolated separately. So we need to add the separate isolate support to fibjs.
